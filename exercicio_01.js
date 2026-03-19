@@ -1,13 +1,3 @@
-console.log("Olá Mundo");
-
-let nome = "Danilo";
-let idade = 35;
-let peso = 125.9;
-let sabe = true;
-let filhos = 5;
-
-console.log("O nome do meu companheiro é Danilo");
-
 
 function somarNumeros() {
     let soma = 0;
@@ -35,4 +25,3 @@ function somarNumeros() {
 };
 
 
-somarNumeros();

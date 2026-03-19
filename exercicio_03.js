@@ -1,4 +1,4 @@
-function ex03() {
+function bancoAnual() {
 
     let ganhoAnual = 0;
     let gastoAnual = 0;
@@ -16,9 +16,9 @@ function ex03() {
 
     let saldo = ganhoAnual - gastoAnual;
 
-    alert("Ganho anual: ", ganhoAnual);
-    alert("Gasto anual: ", gastoAnual);
-    alert("Saldo anual: ", saldo);
+    alert("Ganho anual: " + ganhoAnual);
+    alert("Gasto anual: " + gastoAnual);
+    alert("Saldo anual: " + saldo);
 
     if (saldo > 0) {
         alert("Lucro!");
@@ -30,4 +30,3 @@ function ex03() {
 }
 
 
-ex03();
