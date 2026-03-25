@@ -1,35 +1,38 @@
 function sovetex() {
 
-    let sabor = prompt("Escollha um sorvetex |A|Chocolate-R$1,50 |B|Morango-R$2,50 |C|Creme-R$2,50 |D|Manga-R$3,20 |E|Melancia-R$3,40 |F|Vanilla Ice-R$3,00 |G|Céu Azul |H|Brownie-R$4,00 |I|Hawaiano-R$5,00");
+    alert("Escollha um sorvetex |A|Chocolate-R$1,50 |B|Morango-R$2,50 |C|Creme-R$2,50 |D|Manga-R$3,20 |E|Melancia-R$3,40 |F|Vanilla Ice-R$3,00 |G|Céu Azul-R$3,60 |H|Brownie-R$4,00 |I|Hawaiano-R$5,00");
+    let sabor = prompt("minha pikex");
     sabor = sabor.toLowerCase
-    switch (sabor){
+    switch (sabor) {
         case "a":
             alert("Chocolate-1,50");
-        break;
+            break
         case "b":
             alert("Morango-2,50");
-        break;
+            break
         case "c":
             alert("Creme-2,50");
-        break;
+            break
         case "d":
             alert("Manga-3,20");
-        break;
+            break
         case "e":
             alert("Melancia-R$3,40");
-        break;
+            break
         case "f":
-            alert("ICE-ICE-BABY");
-        break;
+            alert("ICE-ICE-BABY-R$3,00");
+            break
         case "g":
-            alert("Céu Azul-")
-        
-
-
-
-
-
+            alert("Céu Azul-R$3,60");
+            break
+        case "H":
+            alert("Brownie-R$4,00");
+            break
+        case "i":
+            alert("Hawaiano-R$5,00");
+            default
+            :
     }
 
-
 }
+sovetex();
